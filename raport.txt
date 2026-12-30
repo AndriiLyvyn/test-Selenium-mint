@@ -1,0 +1,8 @@
+Transakcje: 8
+Sprzedane sztuki: 22
+Przychód: 393.20 zł
+Ranking produktów:
+Mysz: 137.20 zł
+Kawa: 117.50 zł
+Kubek: 70.50 zł
+Zeszyt: 68.00 zł
